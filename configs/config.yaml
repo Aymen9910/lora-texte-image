@@ -1,0 +1,29 @@
+modele_base: "stable-diffusion-v1-5/stable-diffusion-v1-5"
+concept: "zellige"            # à confirmer avec l'équipe
+mot_declencheur: "zlj style"
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  resolution: 512
+
+lora:
+  rang: 8
+  alpha: 8
+  cibles: ["to_q", "to_k", "to_v", "to_out.0"]
+
+entrainement:
+  lr: 1.0e-4
+  steps: 1500
+  batch_size: 1
+  grad_accum: 4
+  mixed_precision: "fp16"
+  seed: 42
+  output_dir: "outputs/lora"
+  gradient_checkpointing: true
+  adam_8bit: true
+
+generation:
+  steps: 30
+  guidance: 7.5
+  prompts: ["a door", "a living room interior", "a vase on a table", "a fountain"]
