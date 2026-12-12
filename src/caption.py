@@ -22,7 +22,7 @@ def legende():
         img = Image.open(f).convert("RGB")
         entree = proc(images=img, text="a photo of", return_tensors="pt").to(device, torch.float16)
         with torch.no_grad():
-            ids = blip.generate(**entree, max_new_tokens=30)
+            ids = blip.generate(**entree, max_new_tokens=30, num_beams=3, no_repeat_ngram_size=3)
         texte = proc.decode(ids[0], skip_special_tokens=True).strip()
         texte = f"{texte}, {declencheur}"
         lignes.append({"file_name": f.name, "text": texte})
