@@ -1,7 +1,7 @@
 modele_base: "stable-diffusion-v1-5/stable-diffusion-v1-5"
 concept: "zellige"            # à confirmer avec l'équipe
 mot_declencheur: "zlj style"
-
+lora_final: "outputs/lora/v2_r8/step1000"
 data:
   raw_dir: "data/raw"
   processed_dir: "data/processed"

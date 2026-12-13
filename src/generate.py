@@ -8,7 +8,7 @@ from config import charge_config, RACINE
 COLONNES = [  # (titre, échelle LoRA ou None = LoRA désactivé, avec mot déclencheur ?)
     ("base", None, False),
     ("base + mot", None, True),
-    ("LoRA 0.5", 0.5, True),
+    ("LoRA 1.5", 1.5, True),
     ("LoRA 1.0", 1.0, True),
     ("LoRA 1.0 sans mot", 1.0, False),
 ]
