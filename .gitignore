@@ -8,3 +8,5 @@ outputs/**/*.png
 !**/.gitkeep
 data/rejet/*
 data/test/*
+
+outputs/lora/**/step500/
