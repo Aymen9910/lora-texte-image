@@ -1,8 +1,8 @@
 # Adapter Stable Diffusion au zellige marocain avec LoRA
 
-Projet 5 — IA générative visuelle, EMSI Rabat, 5IASD.
+Projet 5 — IA générative visuelle, EMSI Rabat, 5IASD6.
 Équipe : Mohamed Aymen Malek, Hamza Kassimi, Mohamed El Amine El Boudihi.
-Encadrants : Pr Mohammed El Hassouni, Pr Abdoul Nasser Hamidou Soumana.
+Encadrant : Pr Abdoul Nasser Hamidou Soumana.
 
 ## Objectif
 Spécialiser **Stable Diffusion 1.5** sur le style **zellige marocain** à partir de **30 images**,
